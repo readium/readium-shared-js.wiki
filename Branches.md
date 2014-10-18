@@ -6,6 +6,18 @@ https://github.com/readium/readium-shared-js/branches/all
 _??_  
 **STATUS**: delete?
 
+* https://github.com/readium/readium-shared-js/tree/feature/factory-refactoring  
+_??_  
+**STATUS**: delete?
+
+* https://github.com/readium/readium-shared-js/tree/feature/annotations_refactor  
+_??_  
+**STATUS**: delete?
+
+* https://github.com/readium/readium-shared-js/tree/feature/footnotes  
+_Montano's "plugin" (event framework) contribution to support popup footnotes_  
+**STATUS**: pending review + will probably serve as inspiration, not merge as-is.
+
 * https://github.com/readium/readium-shared-js/tree/feature/prevNextPage  
 _Experimental "sub-pagination" feature (designed and coded as part of the Comics Hackathon in Paris)_  
 Pull Request: N/A  
