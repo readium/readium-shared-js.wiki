@@ -2,6 +2,15 @@ https://github.com/readium/readium-shared-js/branches/all
 
 # Features
 
+
+* https://github.com/readium/readium-shared-js/tree/feature/improve_cfi_accuracy  
+_??_  
+**STATUS**: ongoing (Juan Corona)
+
+* https://github.com/readium/readium-shared-js/tree/feature/is_element_cfi_visible  
+_??_  
+**STATUS**: ongoing (Juan Corona)
+
 * https://github.com/readium/readium-shared-js/tree/feature/Hackathon_Jan_2014  
 _??_  
 **STATUS**: delete?
