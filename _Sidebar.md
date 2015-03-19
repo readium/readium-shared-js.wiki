@@ -1,1 +1,0 @@
-[Creating a plugin](https://github.com/readium/readium-shared-js/wiki/Plugins#creating-a-plugin)
