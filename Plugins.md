@@ -1,3 +1,4 @@
+Note: This feature is not yet in `master`, it is available as a work in progress in `feature/plugins`
 ## Creating a plugin
 
 #### Minimal template
