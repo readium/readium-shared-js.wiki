@@ -102,3 +102,9 @@ require(['readium-plugins/changeBackground'], function (config) {
 
 By default if the plugin is not configured in `_loader.js` (`require(['readium-plugins/changeBackground']);`) the background color used will be `yellow`
 if the value is set in `_loader.js` like shown above it will be `red`.
+
+#### Including your own libraries
+
+Since we can take advantage of RequireJS it is easy to include and use your own set of third party libraries:
+...Todo: finish this section...
+It is best that you include all your libraries in a folder along with your main plugin source file.
