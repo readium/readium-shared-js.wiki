@@ -1,5 +1,3 @@
-# Change Log
-
 ## [0.18](https://github.com/readium/readium-shared-js/tree/0.18) (2015-05-05)
 
 [Full Changelog](https://github.com/readium/readium-shared-js/compare/0.17...0.18)
