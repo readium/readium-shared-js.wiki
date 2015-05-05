@@ -10,7 +10,7 @@
 
 - New event: CONTENT\_DOCUMENT\_UNLOADED [\#175](https://github.com/readium/readium-shared-js/pull/175) ([JCCR](https://github.com/JCCR))
 
-~~~- \[feature\]\[32703\] pagination [\#170](https://github.com/readium/readium-shared-js/pull/170) ([aDaewookJung](https://github.com/aDaewookJung))~~~
+~~- \[feature\]\[32703\] pagination [\#170](https://github.com/readium/readium-shared-js/pull/170) ([aDaewookJung](https://github.com/aDaewookJung))~~
 
 ## [0.17](https://github.com/readium/readium-shared-js/tree/0.17) (2015-03-20)
 
