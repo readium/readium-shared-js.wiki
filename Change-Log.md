@@ -6,7 +6,7 @@
 
 - CSS column count/width fix for two-page synthetic spread layout \(fixes Firefox video flickering, and native WebView touch event support\) [\#169](https://github.com/readium/readium-shared-js/pull/169) ([danielweck](https://github.com/danielweck))
 
-- add a check before setting members of ele.style [\#178](https://github.com/readium/readium-shared-js/pull/178) ([chine](https://github.com/chine))
+~~- add a check before setting members of ele.style [\#178](https://github.com/readium/readium-shared-js/pull/178) ([chine](https://github.com/chine))~~
 
 - New event: CONTENT\_DOCUMENT\_UNLOADED [\#175](https://github.com/readium/readium-shared-js/pull/175) ([JCCR](https://github.com/JCCR))
 
