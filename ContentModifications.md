@@ -6,27 +6,33 @@ To perform its "reading system" functions, Readium's underlying rendering / layo
 
 ## Fixed layout (FXL)
 
-### Basic example
+### Example
 
 https://readium.firebaseapp.com/?epub=epub_content%2Fpage-blanche
 (this is a link to Readium's online "cloud reader", but the offline Chrome extension provides near-identical functionality https://chrome.google.com/webstore/detail/readium/fepbnnnkkadjhjahcafoaglimekefifl )
 
-### Long story
+### Styling
 
 By definition, fixed-layout ebooks (aka "pre-paginated" EPUB3) are geared towards visual fidelity, so reading systems are expected to preserve the original layout and styling rules specified by content creators. Readium does *not* inject any user-defined style preferences in FXL documents, unlike reflowable publications where authored CSS can be overridden, e.g. font-size, line-height, color scheme, etc.
 
-With pre-paginated ebooks, each spine item (i.e. HTML or SVG content document) corresponds to a single page. Each HTML page declares its intrinsic dimensions using the "viewport" metadata, for example: `html > head > meta @name="viewport" @content="width=1024, height=768"`. The pages may be displayed on their own, or side-by-side as part of a page spread, or even as a full sequence of pages when the scroll layout is enabled ("continuous" view mode). Irrespective of the rendering mode, each page is hosted in an HTML `iframe`. By default, Readium displays pages so that they fit entirely within the visible viewport, whilst preserving the aspect ratio. In other words, wide/tall pages must be scaled down, and conversely: narrow/short pages must be scaled up in order to fit the available screen real estate. Users can choose to display pages at 100% scaling (i.e. the original dimensions), in which case the viewport can be scrolled / panned. 
+### Layout
 
-### Short story
+With pre-paginated ebooks, each spine item (i.e. HTML or SVG content document) corresponds to a single page. Each HTML page declares its intrinsic dimensions using the "viewport" metadata, for example: `html > head > meta @name="viewport" @content="width=1024, height=768"`. The pages may be displayed on their own, or side-by-side as part of a page spread, or even as a full sequence of pages when the scroll layout is enabled ("continuous" view mode). Irrespective of the rendering mode, each page is hosted in an HTML `iframe`.
 
-The actual page scaling is implemented on the HTML root element of each spine item document, using the style attribute:
+### Scaling
+
+By default, Readium displays pages so that they fit entirely within the visible viewport, while preserving the aspect ratio. In other words, wide/tall pages must be scaled down, and ; conversely ; narrow/short pages must be scaled up in order to fit the available screen real estate. Users can choose to display pages at any arbitrary scaling (100% = original dimensions, 200% = twice as large, 50% = half the size, etc.). When the page become larger than the visible viewport, the view can be scrolled / panned.
+
+The actual page scaling is implemented on the HTML root element of each spine item document, using the style attribute to apply a CSS 2D transform:
 
 ```css
 transform: scale(0.5);
 transform-origin: 0px 0px 0px;
+
 opacity: 1;"
 ```
 
+There is an additional `opacity` rule to handle the transition from hidden to visible (no fading visual effects are applied).
 
 
 ## Reflow
