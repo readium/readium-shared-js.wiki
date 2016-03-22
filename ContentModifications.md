@@ -6,10 +6,19 @@ To perform as a "reading system", Readium's underlying rendering / layout engine
 
 ## Fixed layout (FXL)
 
-### Example
+### "Page Blanche" EPUB sample
 
 https://readium.firebaseapp.com/?epub=epub_content%2Fpage-blanche
-(this is a link to Readium's online "cloud reader", but the offline Chrome extension provides near-identical functionality https://chrome.google.com/webstore/detail/readium/fepbnnnkkadjhjahcafoaglimekefifl )
+
+Note that the above link points to Readium's online "cloud reader". This is the default deployment URL at *Firebase*, which is the static hosting service currently used for continuous integration of the application builds generated from the develop branches of the ReadiumJS GitHub repositories.
+
+There is an alternate app deployment URL at *Surge*:
+
+https://readium.surge.sh/?epub=https%3A%2F%2Freadium.firebaseapp.com%2Fepub_content%2Fpage-blanche
+
+Also note that the offline Chrome extension provides near-identical functionality to the online cloud reader (they are both based off the same source code):
+
+https://chrome.google.com/webstore/detail/readium/fepbnnnkkadjhjahcafoaglimekefifl
 
 ### Styling
 
