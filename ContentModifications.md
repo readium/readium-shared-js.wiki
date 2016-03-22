@@ -65,7 +65,7 @@ Just as with fixed-layout ebooks, reflowable documents (i.e. HTML spine items) a
 
 ### Styling
 
-It is commonly accepted that with reflowable ebooks, users are given some degree of control over the contents' visual presentation. In other words, authored styles may effectively be overridden by user preferences. Readium currently allows users to change the font size (which automatically adjusts the line height too), and there are predefined color schemes (including a dark one).
+It is commonly accepted that with reflowable ebooks, users are given some degree of control over the contents' visual presentation. In other words, authored styles may effectively be overridden by user preferences. Readium currently allows users to change the font size (which automatically adjusts the line height too), and there are predefined color schemes (including a dark one / "night" mode).
 
 Readium's current implementation specifically targets the following HTML markup elements: `p`, `div`, `span`, `h1`, `h2`, `h3`, `h4`, `h5`, `h6`, `li`, `blockquote`, `td`, and `pre`. The `font-size` and `line-height` CSS is applied via the `style` attribute. In addition, the following attributes are inserted in order to record the original computed style: `data-original-font-size` and `data-original-line-height`. Note that this styling technique may change in a future revision of Readium.
 
