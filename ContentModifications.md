@@ -67,7 +67,7 @@ Just as with fixed-layout ebooks, reflowable documents (i.e. HTML spine items) a
 
 It is commonly accepted that with reflowable ebooks, users are given some degree of control over the contents' visual presentation. In other words, authored styles may effectively be overridden by user preferences. Readium currently allows users to change the font size (which automatically adjusts the line height too), and there are predefined color schemes (including a dark one / "night" mode).
 
-Readium's current implementation specifically targets the following HTML markup elements: `p`, `div`, `span`, `h1`, `h2`, `h3`, `h4`, `h5`, `h6`, `li`, `blockquote`, `td`, and `pre`. The `font-size` and `line-height` CSS is applied via the `style` attribute. In addition, the following attributes are inserted in order to record the original computed style: `data-original-font-size` and `data-original-line-height`. Note that this styling technique may change in a future revision of Readium.
+Readium's current implementation specifically targets the following HTML markup elements: `p`, `div`, `span`, `h1`, `h2`, `h3`, `h4`, `h5`, `h6`, `li`, `blockquote`, `td`, and `pre`. The `font-size` and `line-height` CSS is applied via the `style` attribute. In addition, the following attributes are inserted in in the DOM to record the original computed style: `data-original-font-size` and `data-original-line-height`. Note that this styling technique may change in a future revision of Readium.
 
 As for "themes", Readium currently changes the foreground and background colors of the `body` element via the `style` attribute. For example:
 
@@ -78,6 +78,42 @@ background-color: rgb(20, 20, 20);
 
 ### Dynamic pagination
 
+Readium utilizes CSS columns to present reflowable documents in a paginated fashion. Each column effectively corresponds to a page, and depending on font size, line height (etc.) the HTML document requires a specific number of columns to be fully laid (i.e. total page count for a given spine item). Readium relies entirely on the web browser (or webview component) to return the correct information about columns allocation, but Readium's pagination engine does have to ensure that the total number of columns is queried only once the document is fully rendered (including all CSS styles, processing of media queries, acquisition of font faces, transformation + presentation of MathML, etc.)
+
+The net result is that:
+1) the `body` element of HTML content documents receives additional CSS in the `style` attribute, to reset the `margin` and `padding`:
+
+```css
+margin: 0px;
+padding: 0px;
+```
+
+2) the `html` element is where CSS columns are created (note that `margin` and `padding` are also reset here):
+
+```css
+margin: 0px;
+padding: 0px;
+border: 0px;
+
+font-size: 100%;
+
+opacity: 1;
+
+position: relative;
+left: 0px;
+top: 0px;
+width: 1160px;
+height: 806px;
+
+column-gap: 60px;
+
+min-height: 806px;
+max-height: 806px;
+
+
+column-width: auto;
+column-count: 2;
+```
 
 
 ## EPUB3 Media Overlays
