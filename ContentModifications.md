@@ -81,6 +81,7 @@ background-color: rgb(20, 20, 20);
 Readium utilizes CSS columns to present reflowable documents in a paginated fashion. Each column effectively corresponds to a page, and depending on font size, line height (etc.) the HTML document requires a specific number of columns to be fully laid (i.e. total page count for a given spine item). Readium relies entirely on the web browser (or webview component) to return the correct information about columns allocation, but Readium's pagination engine does have to ensure that the total number of columns is queried only once the document is fully rendered (including all CSS styles, processing of media queries, acquisition of font faces, transformation + presentation of MathML, etc.)
 
 The net result is that:
+
 1) the `body` element of HTML content documents receives additional CSS in the `style` attribute, to reset the `margin` and `padding`:
 
 ```css
@@ -105,16 +106,21 @@ top: 0px;
 width: 1160px;
 height: 806px;
 
-column-gap: 60px;
-
 min-height: 806px;
 max-height: 806px;
 
+column-gap: 60px;
 
 column-width: auto;
 column-count: 2;
 ```
 
+Note that there is a slight difference in the column values single-page mode is enabled (versus the two-page spread view):
+
+```css
+column-width: 550px;
+column-count: auto; 
+```
 
 ## EPUB3 Media Overlays
 
