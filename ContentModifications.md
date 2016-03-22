@@ -1,6 +1,10 @@
+> THIS IS WORK IN PROGRESS...
+
 # EPUB Content Modifications (CSS, DOM, Javascript, etc.)
 
-To perform as a "reading system", Readium's underlying rendering / layout engine injects additional functionality ; such as styling ; into each EPUB document that it loads (i.e. HTML, SVG). This wiki page aims to provide an accurate description of all the CSS, DOM and Javascript modifications that affect authored content.
+To perform as a "reading system", Readium's underlying rendering / layout engine injects additional functionality ; such as styling ; into each EPUB content document that it loads (i.e. HTML, SVG).
+
+This page of documentation aims to provide an accurate and exhaustive description of all the CSS, DOM and Javascript modifications that may affect authored content. This is meant to be read in a linear fashion (from top to bottom), as some background information presented at the beginning is not repeated further down.
 
 ***
 
@@ -57,3 +61,5 @@ The visually-highlighted synchronization of the text structure with audio clips 
 ## navigator.epubReadingSystem
 
 ## Annotation highlights
+
+## Keyboard handling
