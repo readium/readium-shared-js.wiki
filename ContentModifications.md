@@ -128,7 +128,7 @@ The visually-highlighted synchronization of the text structure with audio clips 
 
 ## MathML and MathJax
 
-...
+Readium inserts the MathJax script in each HTML document that contains MathML markup. The MathML fragments are processed by MathJax and are converted to SVG. MathJax uses its own set of styles, and injects a number of additional fragments in the DOM. There are no external font dependencies. All glyphs are SVG paths. MathJax is configured with accessibility support, so keyboard interaction is handled appropriately (including capturing tab and arrow key navigation).
 
 ## navigator.epubReadingSystem
 
