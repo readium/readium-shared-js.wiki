@@ -122,6 +122,18 @@ column-width: 550px;
 column-count: auto; 
 ```
 
+### Image resizing
+
+At the time of writing, Readium applies simple styling rules (via the `style` attribute) to images that are rendered within CSS columns (i.e. dynamic reflowable pages). The desired goal is to ensure that images fit vertically and horizontally within a given column of document text, without overlap / overflow into the next page. There are known issues with the current trivial approach:
+
+```css
+max-width: 98%;
+max-height: 98%;
+
+height: auto;
+width: auto;
+```
+
 ## EPUB3 Media Overlays
 
 The visually-highlighted synchronization of the text structure with audio clips requires the insertion of CSS styles and classes into the document markup. As per the EPUB3 specification, authors can specify the CSS class name to be injected in the currently-playing element, and the one that gets applied to the root `html` element of the playing HTML document (authors are expected to define the associated styles within the publication). In the absence of such class declaration in the Media Overlays metadata, Readium's default class name is `mo-active-default`, and the associated style is:
