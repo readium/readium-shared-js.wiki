@@ -186,8 +186,10 @@ Authored links are processed by Readium so that the appropriate redirection is p
 
 ## Keyboard handling
 
-...
+Readium forwards keyboard events emitted within iframes (i.e. content viewports) to the application's chrome, in order to trigger navigation / interaction commands. More information here: https://github.com/readium/readium-js-viewer/wiki/Keyboard
+
+PS: there are known issues due to how Readium intercepts and prioritizes keyboard input (actual behaviour depends on the platform / web browser). This will be addressed in a future release.
 
 ## Pointing device (mouse, touch, etc.)
 
-...
+The touch handler is currently disabled in Readium. Previous versions used to intercept swipe gestures within iframes (i.e. content viewports) in order to trigger page navigation commands.
