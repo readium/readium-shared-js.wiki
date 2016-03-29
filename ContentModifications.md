@@ -124,7 +124,23 @@ column-count: auto;
 
 ## EPUB3 Media Overlays
 
-The visually-highlighted synchronization of the text structure with audio clips requires the insertion of CSS styles and classes into the document markup.
+The visually-highlighted synchronization of the text structure with audio clips requires the insertion of CSS styles and classes into the document markup. As per the EPUB3 specification, authors can specify the CSS class name to be injected in the currently-playing element (authors are expected to define the associated styles within the publication). In the absence of such class declaration in the Media Overlays metadata, Readium's default class name is `mo-active-default`, and the associated style is:
+
+```css
+background-color: yellow !important;
+color: black !important;
+border-radius: 0.4em;
+```
+
+Readium also allows users to enforce their own choice of style from a predefined set of options, such as:
+
+```css
+background-color: yellow !important;
+color: black !important;
+border-color: transparent !important;
+border-radius: 0.4em !important;
+box-shadow: 0px 0px 0.4em #333333 !important
+```
 
 ## MathML and MathJax
 
