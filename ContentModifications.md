@@ -128,11 +128,11 @@ The visually-highlighted synchronization of the text structure with audio clips 
 
 ## MathML and MathJax
 
-Readium inserts the MathJax script in each HTML document that contains MathML markup. The MathML fragments are processed by MathJax and are converted to SVG. MathJax uses its own set of styles, and injects a number of additional fragments in the DOM. There are no external font dependencies. All glyphs are SVG paths. MathJax is configured with accessibility support, so keyboard interaction is handled appropriately (including capturing tab and arrow key navigation).
+Readium inserts the MathJax script in each HTML document that contains MathML markup. The MathML fragments are processed by MathJax and are converted to SVG. MathJax uses its own set of styles, and injects a number of additional fragments in the DOM. There are no external font dependencies. All glyphs are SVG paths. MathJax is configured with accessibility support, so keyboard interaction is handled appropriately (e.g. tab and arrow key navigation).
 
 ## navigator.epubReadingSystem
 
-As per the EPUB3 specification, Readium injects the `navigator.epubReadingSystem` object into each loading HTML document (including nested iframes). Readium-specific properties are exposed through `navigator.epubReadingSystem.readium.buildInfo` to record build / version information (based on Git repository data). A "special" EPUB was created to read this data via Javascript: https://readium.firebaseapp.com/?epub=epub_content%2FepubReadingSystem
+As per the EPUB3 specification, Readium injects the `navigator.epubReadingSystem` object into each loading HTML document (including nested iframes). Readium-specific properties are exposed through `navigator.epubReadingSystem.readium.buildInfo` to record build / version information (based on Git repository data). Here is a "special" EPUB that displays this information via Javascript: https://readium.firebaseapp.com/?epub=epub_content%2FepubReadingSystem
 
 ## Annotation highlights
 
