@@ -168,6 +168,10 @@ This is currently an experimental feature in Readium (enabled in "development" b
 }
 ```
 
+## Hyperlinking
+
+Authored links are processed by Readium so that the appropriate redirection is performed. For example, external links are opened in a new web browser window or tab. Internal links ; such as `chapter1.html#heading2` ; are converted by Readium's navigation mechanism to load the correct spine item, page offset, etc.
+
 ## Keyboard handling
 
 ...
