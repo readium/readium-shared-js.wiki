@@ -132,7 +132,7 @@ Readium inserts the MathJax script in each HTML document that contains MathML ma
 
 ## navigator.epubReadingSystem
 
-...
+As per the EPUB3 specification, Readium injects the `navigator.epubReadingSystem` object into each loading HTML document (including nested iframes). Readium-specific properties are exposed through `navigator.epubReadingSystem.readium.buildInfo` to record build / version information (based on Git repository data). A "special" EPUB was created to read this data via Javascript: https://readium.firebaseapp.com/?epub=epub_content%2FepubReadingSystem
 
 ## Annotation highlights
 
