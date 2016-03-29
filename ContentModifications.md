@@ -193,3 +193,7 @@ PS: there are known issues due to how Readium intercepts and prioritizes keyboar
 ## Pointing device (mouse, touch, etc.)
 
 The touch handler is currently disabled in Readium. Previous versions used to intercept swipe gestures within iframes (i.e. content viewports) in order to trigger page navigation commands.
+
+## Popup footnotes
+
+There is experimental support for popup footnotes in Readium, not currently publicly available. The basic design principle is to hide note content (e.g. an `aside` DOM fragment), and to display this content upon explicit user interaction / link activation. The current prototype implementation uses a modal popup dialog to render the extracted note fragment, rather than a callout that would be visually-aligned with the source hyperlink (akin to a "speech bubble"). The modal dialog offers better accessibility, at the cost of the loss of styling for note content that contains rich CSS.
