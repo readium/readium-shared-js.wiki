@@ -122,6 +122,12 @@ column-width: 550px;
 column-count: auto; 
 ```
 
+### Optimal page width
+
+The pagination engine lays columns of text based on a predefined page width (which is configurable in Readium's latest version), so that runs of text / numbers of characters per line does not exceed a reasonable value (as this would otherwise affect readability). Blank space on the left and right sides of the content viewport can become quite wide when the web browser window is maximized on a large display. Users can choose to disable the width limitation, if they wish to use the entire horizontal screen real estate.
+
+Note that in Readium's current version, the scroll-view mode does not apply any width limitation: the text always stretches horizontally to occupy the maximum available space. This behaviour may change in a future version of Readium to harmonize with the design of the paginated view.
+
 ### Image resizing
 
 At the time of writing, Readium applies simple styling rules (via the `style` attribute) to images that are rendered within CSS columns (i.e. dynamic reflowable pages). The desired goal is to ensure that images fit vertically and horizontally within a given column of document text, without overlap / overflow into the next page. There are known issues with the current trivial approach:
