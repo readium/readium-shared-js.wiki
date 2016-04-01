@@ -203,8 +203,3 @@ The touch handler is currently disabled in Readium. Previous versions used to in
 ## Popup footnotes
 
 There is experimental support for popup footnotes in Readium, not currently publicly available. The basic design principle is to hide note content (e.g. an `aside` DOM fragment), and to display this content upon explicit user interaction / link activation. The current prototype implementation uses a modal popup dialog to render the extracted note fragment, rather than a callout that would be visually-aligned with the source hyperlink (akin to a "speech bubble"). The modal dialog offers better accessibility, at the cost of the loss of styling for note content that contains rich CSS.
-
-## Font face loading?
-
-TODO
-https://github.com/readium/readium-shared-js/blob/master/js/views/font_loader.js#L26
