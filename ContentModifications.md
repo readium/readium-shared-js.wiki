@@ -36,7 +36,7 @@ By definition, fixed-layout ebooks (aka "pre-paginated" EPUB3) are geared toward
 
 By default, Readium displays pages so that they fit entirely within the visible viewport, while preserving the aspect ratio. In other words, wide/tall pages must be scaled down, and ; conversely ; narrow/short pages must be scaled up in order to fit the available screen real estate. Users can choose to display pages at any arbitrary scaling (100% = original dimensions, 200% = twice as large, 50% = half the size, etc.). When the page become larger than the visible viewport, the view can be scrolled / panned.
 
-The actual page scaling is implemented on the HTML root element of each spine item document, using the style attribute to apply a CSS transform:
+The actual page scaling is implemented on the HTML root element of each spine item document, using the `style` attribute to apply a CSS transform:
 
 ```css
 transform: scale(0.5);
@@ -47,6 +47,19 @@ opacity: 1;
 
 There is an additional `opacity` rule to handle the page transition from hidden to visible. No actual fading visual effects are applied, this is just Readium's internal implementation detail.
 
+In more recent Readium versions, there are also `min-width` and `min-height` rules matching the unscaled `width` and `height` values of the "viewport" meta, to address rendering bugs (surface clipping) in some web browsers, with content that uses some combination of DOM containers and CSS absolute positioning rules.
+
+```css
+min-width: 1024px;
+min-height: 768px;
+```
+
+Furthermore, Readium applies the "viewport" dimensions to the `body` element (also via a `style` attribute), to ensure correct measurements (see http://www.idpf.org/epub/31/spec/epub-contentdocs.html#sec-fxl-icb-html).
+
+```css
+width: 1024px;
+height: 768px;
+```
 
 ## Reflow
 
