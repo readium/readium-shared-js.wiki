@@ -15,6 +15,8 @@ Readium's current SMIL Media Overlays implementation of "skippables" and "escapa
 
 ReadiumJS:
 https://github.com/readium/readium-js/blob/develop/js/epub-model/package_document_parser.js#L305
+https://github.com/readium/readium-js/issues/155
 
 ReadiumSDK:
 https://github.com/readium/readium-sdk/blob/develop/ePub3/ePub/media-overlays_smil_model.cpp#L1173
+https://github.com/readium/readium-sdk/issues/270
