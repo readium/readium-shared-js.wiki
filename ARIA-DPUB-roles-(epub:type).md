@@ -21,3 +21,11 @@ https://github.com/readium/readium-js/issues/155
 ReadiumSDK:  
 https://github.com/readium/readium-sdk/blob/develop/ePub3/ePub/media-overlays_smil_model.cpp#L1173  
 https://github.com/readium/readium-sdk/issues/270
+
+There is also a prototype ReadiumJS implementation to support HTML parsing (in addition to existing XHTML) and to handle the `role` attribute (in addition to `epub:type`). Related pull requests:
+https://github.com/readium/readium-js-viewer/pull/483  
+https://github.com/readium/readium-js/pull/134  
+https://github.com/readium/readium-shared-js/pull/252  
+https://github.com/readium/readium-cfi-js/pull/45  
+Notably, there is "helper" function to centralise the use of `role` or `epub:type` across ReadiumJS, depending on whether EPUB content documents are HTML or XHTML:  
+https://github.com/readium/readium-shared-js/pull/252/files#diff-103715cf0e3db43f218c7235fd2a18fbR77
