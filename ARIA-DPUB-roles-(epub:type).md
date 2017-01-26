@@ -14,9 +14,9 @@ https://github.com/readium/readium-js-viewer/pull/505
 Readium's current SMIL Media Overlays implementation of "skippables" and "escapables" relies on `epub:type` values to infer whether DOM elements can be skipped or escaped during playback. Note that the list of supported values is currently bogus, must check latest EPUB3.1 specification to adjust accordingly ( http://www.idpf.org/epub/31/spec/epub-mediaoverlays.html#sec-skippability and http://www.idpf.org/epub/31/spec/epub-mediaoverlays.html#sec-escabaility )
 
 ReadiumJS:
-https://github.com/readium/readium-js/blob/develop/js/epub-model/package_document_parser.js#L305
+https://github.com/readium/readium-js/blob/develop/js/epub-model/package_document_parser.js#L305  
 https://github.com/readium/readium-js/issues/155
 
 ReadiumSDK:
-https://github.com/readium/readium-sdk/blob/develop/ePub3/ePub/media-overlays_smil_model.cpp#L1173
+https://github.com/readium/readium-sdk/blob/develop/ePub3/ePub/media-overlays_smil_model.cpp#L1173  
 https://github.com/readium/readium-sdk/issues/270
